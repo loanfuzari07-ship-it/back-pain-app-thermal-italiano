@@ -322,8 +322,11 @@ function LoginPage({ onLogin }: { onLogin: (email: string) => void }) {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center p-6" style={{ background: heroGradient }}>
       <div className="w-full max-w-md bg-white rounded-3xl tst-shadow-soft p-8 md:p-10">
-        <LogoBadge size={56} />
-        <h1 className="font-display text-2xl md:text-3xl mt-5 mb-6">Accedi alla tua area membri</h1>
+        <div className="flex items-center gap-3 mb-6">
+          <LogoBadge size={48} />
+          <p className="font-display text-xl" style={{ color: C.primary }}>Thermal Salt Protocol</p>
+        </div>
+        <h1 className="font-display text-2xl md:text-3xl mb-6">Accedi alla tua area membri</h1>
         <LoginForm {...formProps} />
       </div>
     </div>
@@ -565,14 +568,20 @@ function ProgressCard({ daysCompleted, totalDays, streak, tasksToday, tasksTotal
         </div>
         <ProgressRing percent={percent} />
       </div>
-      <div className="grid grid-cols-2 gap-4">
+      <div className="flex flex-col gap-3">
         <div className="flex items-center gap-3 rounded-xl p-4" style={{ background: C.sand50 }}>
           <IconBadge icon={Flame} gradient="linear-gradient(135deg,#F0A874,#E8834B)" />
-          <div><p className="text-sm" style={{ color: C.inkSoft }}>Serie attuale</p><p className="text-lg font-semibold">{streak} giorni</p></div>
+          <div className="flex items-center justify-between flex-1">
+            <p className="text-sm" style={{ color: C.inkSoft }}>Serie attuale</p>
+            <p className="text-lg font-semibold">{streak} giorni</p>
+          </div>
         </div>
         <div className="flex items-center gap-3 rounded-xl p-4" style={{ background: C.sand50 }}>
           <IconBadge icon={Check} gradient="linear-gradient(135deg,#3E7A5F,#1F4D3D)" />
-          <div><p className="text-sm" style={{ color: C.inkSoft }}>Attività completate oggi</p><p className="text-lg font-semibold">{tasksToday} di {tasksTotal}</p></div>
+          <div className="flex items-center justify-between flex-1">
+            <p className="text-sm" style={{ color: C.inkSoft }}>Attività completate oggi</p>
+            <p className="text-lg font-semibold">{tasksToday} di {tasksTotal}</p>
+          </div>
         </div>
       </div>
     </Card>
