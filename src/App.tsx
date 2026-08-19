@@ -320,52 +320,11 @@ function LoginPage({ onLogin }: { onLogin: (email: string) => void }) {
   const formProps: LoginFormProps = { email, setEmail, touched, setTouched, isValid, onLogin }
 
   return (
-    <div className="min-h-screen" style={{ background: C.sand50 }}>
-      <div className="md:hidden min-h-screen flex flex-col">
-        <div className="flex flex-col items-center justify-center pt-14 pb-12 px-6 text-white text-center" style={{ background: heroGradient }}>
-          <LogoBadge size={64} />
-          <p className="font-display text-2xl mt-4">Thermal Salt Protocol</p>
-        </div>
-        <div className="flex-1 bg-white rounded-t-3xl -mt-6 px-6 pt-8 pb-10 tst-shadow-soft relative z-10">
-          <h1 className="font-display text-2xl mb-6">Accedi alla tua area membri</h1>
-          <LoginForm {...formProps} />
-        </div>
-      </div>
-
-      <div className="hidden md:flex min-h-screen">
-        <div className="md:w-1/2 relative overflow-hidden">
-          <div className="absolute inset-0" style={{ background: heroGradient }} />
-          <div className="relative z-10 flex flex-col justify-between p-12 text-white w-full h-full">
-            <div className="flex items-center gap-3">
-              <LogoBadge size={44} />
-              <p className="font-display text-2xl">Thermal Salt Protocol</p>
-            </div>
-            <div className="max-w-md">
-              <svg viewBox="0 0 200 200" className="w-36 h-36 mb-8 opacity-90" aria-hidden="true">
-                <circle cx="100" cy="130" r="55" fill="rgba(255,255,255,0.15)" />
-                <ellipse cx="100" cy="80" rx="60" ry="14" fill="rgba(255,255,255,0.25)" />
-                <path d="M60 78 q40 -22 80 0 l-8 20 q-32 -16 -64 0 z" fill="rgba(255,255,255,0.6)" />
-                <circle cx="130" cy="70" r="5" fill="#F5EFE2" /><circle cx="140" cy="60" r="4" fill="#F5EFE2" /><circle cx="122" cy="60" r="3.5" fill="#F5EFE2" />
-                <rect x="86" y="120" width="28" height="55" rx="10" fill="rgba(255,255,255,0.5)" />
-              </svg>
-              <p className="font-display text-3xl leading-snug mb-3">
-                Un impacco caldo, un rituale di sale e una routine semplice per la tua schiena.
-              </p>
-              <p className="text-white/80">
-                Prepara il tuo impacco termico, segui la tua sequenza di movimenti e monitora i tuoi progressi ogni giorno.
-              </p>
-            </div>
-            <p className="text-white/60 text-sm">La tua area di monitoraggio, al tuo ritmo.</p>
-          </div>
-        </div>
-
-        <div className="flex-1 flex items-center justify-center p-12">
-          <div className="w-full max-w-md bg-white rounded-3xl tst-shadow-soft p-10" style={{ border: `1px solid ${C.sand200}` }}>
-            <LogoBadge size={48} />
-            <h1 className="font-display text-3xl mt-5 mb-6">Accedi alla tua area membri</h1>
-            <LoginForm {...formProps} />
-          </div>
-        </div>
+    <div className="min-h-screen flex flex-col items-center justify-center p-6" style={{ background: heroGradient }}>
+      <div className="w-full max-w-md bg-white rounded-3xl tst-shadow-soft p-8 md:p-10">
+        <LogoBadge size={56} />
+        <h1 className="font-display text-2xl md:text-3xl mt-5 mb-6">Accedi alla tua area membri</h1>
+        <LoginForm {...formProps} />
       </div>
     </div>
   )
