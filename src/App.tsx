@@ -324,7 +324,7 @@ function LoginPage({ onLogin }: { onLogin: (email: string) => void }) {
       <div className="w-full max-w-md bg-white rounded-3xl tst-shadow-soft p-8 md:p-10">
         <div className="flex items-center gap-3 mb-6">
           <LogoBadge size={48} />
-          <p className="font-display text-xl" style={{ color: C.primary }}>Thermal Salt Protocol</p>
+          <p className="font-display text-xl" style={{ color: C.primary }}>Trucco del Sale Termico</p>
         </div>
         <h1 className="font-display text-2xl md:text-3xl mb-6">Accedi alla tua area membri</h1>
         <LoginForm {...formProps} />
@@ -370,7 +370,7 @@ function OnboardingPage({ onComplete }: { onComplete: (data: OnboardingData) => 
           {step === 1 && (
             <>
               <h2 className="font-display text-2xl md:text-3xl mb-2">Personalizziamo la tua esperienza</h2>
-              <p className="mb-8" style={{ color: C.inkSoft }}>Rispondi a poche domande veloci per organizzare la tua routine all'interno di Thermal Salt Protocol.</p>
+              <p className="mb-8" style={{ color: C.inkSoft }}>Rispondi a poche domande veloci per organizzare la tua routine all'interno di Trucco del Sale Termico.</p>
               <div className="space-y-5">
                 <div>
                   <label className="block text-base font-medium mb-2">Come possiamo chiamarti?</label>
@@ -470,7 +470,7 @@ function Sidebar({ active, onNavigate, onLogout, firstName }: { active: TabKey; 
       <div className="px-3 mb-10 flex items-center gap-3">
         <LogoBadge size={40} />
         <div>
-          <p className="font-display text-lg leading-tight">Thermal Salt Protocol</p>
+          <p className="font-display text-lg leading-tight">Trucco del Sale Termico</p>
           <button onClick={() => onNavigate('perfil')} className="text-xs text-white/70 hover:text-white transition-colors">
             Ciao, {firstName || 'benvenuto/a'} · Il mio profilo
           </button>
@@ -1322,7 +1322,7 @@ export default function App() {
               {tab === 'inicio' ? (
                 <>
                   <LogoBadge size={32} />
-                  <span className="font-display text-lg tracking-wide">Thermal Salt Protocol</span>
+                  <span className="font-display text-lg tracking-wide">Trucco del Sale Termico</span>
                 </>
               ) : (
                 <>

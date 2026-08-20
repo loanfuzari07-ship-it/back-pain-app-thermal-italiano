@@ -1,6 +1,6 @@
-# Thermal Salt Protocol
+# Trucco del Sale Termico
 
-Area membri premium per il protocollo "Thermal Salt Protocol" — impacco termico + sequenza di
+Area membri premium per il protocollo "Trucco del Sale Termico" — impacco termico + sequenza di
 movimenti per la schiena. Interfaccia 100% in italiano, realizzata in React + TypeScript +
 Tailwind CSS.
 
